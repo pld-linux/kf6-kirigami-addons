@@ -25,11 +25,14 @@ BuildRequires:	Qt6Qml-devel >= %{qt_ver}
 BuildRequires:	Qt6Quick-devel >= %{qt_ver}
 BuildRequires:	cmake >= 3.20
 BuildRequires:	kf6-extra-cmake-modules >= %{kf_ver}
+BuildRequires:	kf6-kcolorscheme-devel >= %{kf_ver}
 BuildRequires:	kf6-kconfig-devel >= %{kf_ver}
 BuildRequires:	kf6-kcoreaddons-devel >= %{kf_ver}
+BuildRequires:	kf6-kcrash-devel >= %{kf_ver}
 BuildRequires:	kf6-kglobalaccel-devel >= %{kf_ver}
 BuildRequires:	kf6-kguiaddons-devel >= %{kf_ver}
 BuildRequires:	kf6-ki18n-devel >= %{kf_ver}
+BuildRequires:	kf6-kiconthemes-devel >= %{kf_ver}
 BuildRequires:	kf6-kirigami-devel >= %{kf_ver}
 BuildRequires:	ninja
 BuildRequires:	qt6-build >= %{qt_ver}
