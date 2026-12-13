@@ -13,7 +13,7 @@ Summary(pl.UTF-8):	Biblioteka Kirigami addons
 # not strictly part of framework, but closely bound to KF6 (and cmake config is named KF6KirigamiAddons)
 Name:		kf6-kirigami-addons
 Version:	1.16.2
-Release:	1
+Release:	2
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/kirigami-addons/%{kfname}-%{version}.tar.xz
@@ -39,7 +39,7 @@ BuildRequires:	qt6-build >= %{qt_ver}
 BuildRequires:	rpmbuild(macros) >= 1.164
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	xz
-Requires:	Qt6Core >= %{qt_ver}
+%requires_eq_to	Qt6Core	Qt6Core-devel
 Requires:	Qt6Gui >= %{qt_ver}
 Requires:	Qt6Qml >= %{qt_ver}
 Requires:	Qt6Quick >= %{qt_ver}
